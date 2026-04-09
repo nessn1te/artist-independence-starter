@@ -1,0 +1,180 @@
+/* ============================================================
+   GLOBAL STYLES
+   Artist Sovereignty Starter Template
+   ============================================================
+
+   You do not need to edit this file.
+   Colors and fonts are controlled by config.js.
+
+   If you want to make design changes beyond what config.js
+   offers, this is the right place to do it.
+   ============================================================ */
+
+/* CSS custom properties (variables) are set in _app.js
+   from your config.js values — see that file for details */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  /* Base font size — all rem units are relative to this */
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  line-height: 1.7;
+  /* Prevents horizontal scroll on mobile */
+  overflow-x: hidden;
+}
+
+/* ----------------------------------------------------------
+   TYPOGRAPHY
+   ---------------------------------------------------------- */
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--color-text);
+}
+
+h1 { font-size: clamp(2rem, 8vw, 4.5rem); }
+h2 { font-size: clamp(1.5rem, 4vw, 2.25rem); }
+h3 { font-size: clamp(1.1rem, 3vw, 1.5rem); }
+
+p {
+  color: var(--color-text);
+  max-width: 65ch; /* Keeps paragraphs readable — no line gets too long */
+}
+
+a {
+  color: var(--color-accent);
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+a:hover {
+  opacity: 0.75;
+}
+
+/* ----------------------------------------------------------
+   LAYOUT UTILITIES
+   ---------------------------------------------------------- */
+
+/* Centers content and sets a max width */
+.container {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+/* Stacks children vertically with consistent gap */
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Section spacing — consistent vertical rhythm across the page */
+.section {
+  padding: 5rem 0;
+  border-top: 1px solid var(--color-border);
+}
+
+.section:first-of-type {
+  border-top: none;
+}
+
+/* Section heading style */
+.section__heading {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin-bottom: 2rem;
+}
+
+/* ----------------------------------------------------------
+   BUTTONS
+   ---------------------------------------------------------- */
+
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.1s ease;
+  text-decoration: none;
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+.btn--primary {
+  background-color: var(--color-accent);
+  color: var(--color-background);
+  border: 2px solid var(--color-accent);
+  font-weight: 700;
+}
+
+.btn--secondary {
+  background-color: transparent;
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+}
+
+.btn--primary:hover,
+.btn--secondary:hover {
+  opacity: 0.8;
+}
+
+/* ----------------------------------------------------------
+   FOCUS STYLES — accessibility
+   Visible keyboard focus ring for all interactive elements
+   ---------------------------------------------------------- */
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+/* ----------------------------------------------------------
+   MEDIA — images and iframes
+   ---------------------------------------------------------- */
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+iframe {
+  border: none;
+  width: 100%;
+}
+
+/* ----------------------------------------------------------
+   HORIZONTAL RULE
+   ---------------------------------------------------------- */
+
+hr {
+  border: none;
+  border-top: 1px solid var(--color-border);
+  margin: 2rem 0;
+}
