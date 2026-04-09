@@ -247,7 +247,9 @@ The Builder tier includes everything here plus:
 
 ## Having trouble?
 
-Office hours are the first Sunday of every month. The link is in your purchase confirmation email.
+See the full walkthrough video at https://nessnite.art/studio 
+Create a FREE account and receive 1 YEAR of access to the studio page. 
+Offer Ends May 1st 2026
 
 For questions between sessions: [nessnite@proton.me](mailto:your@email.com)
 
