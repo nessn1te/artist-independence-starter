@@ -1,4 +1,4 @@
-# Artist Sovereignty Starter Template
+# Artist Independence Starter Template
 ### by Ness Nite — [nessnite.art/independence-kit](https://nessnite.art/independence-kit)
 
 > Own your platform or rent your career.
@@ -117,7 +117,7 @@ Vercel is where your site gets published. It watches your GitHub repository and 
 ## Step 6 — Deploy your site
 
 1. Once you're in Vercel, click **Add New Project**
-2. Find your `artist-sovereignty-starter` repository in the list and click **Import**
+2. Find your `artist-independence-starter` repository in the list and click **Import**
 3. Vercel will detect that it's a Next.js project automatically — you don't need to change any settings
 4. Click **Deploy**
 
@@ -125,7 +125,7 @@ Vercel will build your site. This takes about 60 seconds.
 
 5. When it's done, click **Visit** to see your live site
 
-Your site is now live at a URL like `https://artist-sovereignty-starter-abc123.vercel.app`. It's not pretty yet — we'll connect your own domain in the next step.
+Your site is now live at a URL like `https://artist-independence-starter-abc123.vercel.app`. It's not pretty yet — we'll connect your own domain in the next step.
 
 ---
 
@@ -232,7 +232,7 @@ The `/` at the start is important — it tells the site to look in the `public` 
 
 ---
 
-## Want more? Upgrade to Builder tier
+## Want more? Upgrade to Builder tier (Coming Soon)
 
 The Builder tier includes everything here plus:
 - Fan authentication (Supabase)
@@ -242,7 +242,6 @@ The Builder tier includes everything here plus:
 - Extended video walkthrough
 - Optional 1:1 debugging session
 
-Starter buyers get $25 off Builder. Check your purchase confirmation email for the upgrade link.
 
 ---
 
@@ -250,7 +249,7 @@ Starter buyers get $25 off Builder. Check your purchase confirmation email for t
 
 Office hours are the first Sunday of every month. The link is in your purchase confirmation email.
 
-For questions between sessions: [your@email.com](mailto:your@email.com)
+For questions between sessions: [nessnite@proton.me](mailto:your@email.com)
 
 ---
 
